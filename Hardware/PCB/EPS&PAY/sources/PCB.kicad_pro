@@ -751,7 +751,7 @@
           "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "U10",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -799,7 +799,7 @@
         "uuid": "ebc0af11-4757-422b-8f60-80679a57ff22"
       }
     ],
-    "used_designators": "R45-47,#FLG6-8,L3-5,D3,D6-7,#PWR8-25,#PWR70,#PWR90-91,C6-8,C17,C51-58,U2-4,H1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
