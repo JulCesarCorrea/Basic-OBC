@@ -6332,20 +6332,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "ESTÁ CORRETO?\n"
-		(exclude_from_sim no)
-		(at 225.044 104.648 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-				(thickness 0.1524)
-				(bold yes)
-				(color 255 0 0 1)
-			)
-			(justify left)
-		)
-		(uuid "027126d8-5e87-49cf-874e-67475ed0547c")
-	)
 	(text "scl e sda colocar resis. de 0 ohms perto de cada sensor\n\n"
 		(exclude_from_sim no)
 		(at 287.528 -13.97 0)
@@ -16978,7 +16964,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "7e0c886d-ef6c-41f2-918a-24a121ff2722")
 		(property "Reference" "R18"
 			(at 296.418 39.37 0)
