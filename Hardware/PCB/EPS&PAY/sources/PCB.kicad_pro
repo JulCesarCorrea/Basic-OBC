@@ -799,7 +799,7 @@
         "uuid": "ebc0af11-4757-422b-8f60-80679a57ff22"
       }
     ],
-    "used_designators": "M1-4",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -808,12 +808,12 @@
       "Raiz"
     ],
     [
-      "15c1558e-5164-427b-8259-bdfba763b761",
-      "LDOs"
-    ],
-    [
       "0e86c5da-740a-4c74-a830-38243bb116e0",
       "Carga Útil"
+    ],
+    [
+      "02597822-9bb1-48c4-b6c4-63d592dd8a43",
+      "Buck_3.3V"
     ]
   ],
   "text_variables": {},
