@@ -799,7 +799,7 @@
         "uuid": "ebc0af11-4757-422b-8f60-80679a57ff22"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R31-33,R36-37,#PWR9,#PWR11,#PWR58,#PWR70",
     "variants": []
   },
   "sheets": [
