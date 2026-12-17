@@ -799,7 +799,7 @@
         "uuid": "ebc0af11-4757-422b-8f60-80679a57ff22"
       }
     ],
-    "used_designators": "R31-33,R36-40,R47,#PWR9,#PWR11-13,#PWR58,#PWR70",
+    "used_designators": "#PWR53,#PWR56,#PWR71-72,#PWR74-76,C27,C37,C61-62,R15-18,R39,J1,U2",
     "variants": []
   },
   "sheets": [
@@ -810,10 +810,6 @@
     [
       "0e86c5da-740a-4c74-a830-38243bb116e0",
       "Carga Útil"
-    ],
-    [
-      "02597822-9bb1-48c4-b6c4-63d592dd8a43",
-      "Buck_3.3V"
     ]
   ],
   "text_variables": {},
